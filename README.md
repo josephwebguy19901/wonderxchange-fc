@@ -5,6 +5,10 @@ Next.js + Supabase + Vercel (all free tiers).
 
 > USE IT FIRST. IMPROVE IT LATER.
 
+**Live:** https://wonderxchange-fc.vercel.app · **Player registration:** https://wonderxchange-fc.vercel.app/register
+
+Hosting: Vercel project `wonderxchange-fc` (deploys automatically on every push to `main`). Database: Supabase project `wonderxchange-fc` (eu-west-1).
+
 ## What's in Phase 1
 
 | Page | Who | What |
