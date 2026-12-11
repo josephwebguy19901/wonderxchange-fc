@@ -2,7 +2,7 @@
 
 import { useActionState } from "react";
 import { login } from "./actions";
-import { Crest } from "@/components/Crest";
+import { Logo } from "@/components/Crest";
 
 export default function LoginPage() {
   const [state, action, pending] = useActionState(login, {});
@@ -10,9 +10,8 @@ export default function LoginPage() {
     <main className="flex min-h-dvh items-center justify-center bg-maroon px-4">
       <div className="w-full max-w-sm">
         <div className="mb-6 flex flex-col items-center text-center text-white">
-          <Crest size={72} />
-          <h1 className="mt-3 text-2xl font-bold">Wonderxchange FC</h1>
-          <p className="text-gold-light">Staff login</p>
+          <Logo size={180} light />
+          <p className="mt-3 font-semibold uppercase tracking-widest text-gold">Staff login</p>
         </div>
         <form action={action} className="card space-y-4 p-6">
           <div>

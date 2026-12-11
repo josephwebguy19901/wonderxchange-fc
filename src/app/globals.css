@@ -1,10 +1,10 @@
 @import "tailwindcss";
 
 @theme {
-  --color-maroon: #7a1e2c;
-  --color-maroon-dark: #5a1520;
-  --color-gold: #d4a72c;
-  --color-gold-light: #f3e3b0;
+  --color-maroon: #7e1534;
+  --color-maroon-dark: #5c0f26;
+  --color-gold: #fdc113;
+  --color-gold-light: #fde7a3;
   --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
 }
 

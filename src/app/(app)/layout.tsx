@@ -10,11 +10,11 @@ export default async function AppLayout({ children }: { children: React.ReactNod
   const staff = await getStaff();
   return (
     <div className="min-h-dvh pb-20 sm:pb-0">
-      <header className="sticky top-0 z-20 bg-maroon text-white shadow">
+      <header className="sticky top-0 z-20 border-b-4 border-gold bg-maroon text-white shadow">
         <div className="mx-auto flex max-w-4xl items-center gap-3 px-4 py-2.5">
           <Link href="/sessions" className="flex items-center gap-2">
-            <Crest size={32} />
-            <span className="font-bold">Wonderxchange FC</span>
+            <Crest size={40} />
+            <span className="font-extrabold uppercase tracking-wide">Wonderxchange <span className="text-gold">FC</span></span>
           </Link>
           <nav className="ml-4 hidden gap-1 sm:flex">
             <NavLinks variant="top" />
