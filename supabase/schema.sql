@@ -177,3 +177,8 @@ grant usage on sequence public.player_code_seq to anon, authenticated;
 grant select, insert, update, delete on public.players, public.sessions, public.attendance to authenticated;
 grant select, update on public.profiles to authenticated;
 grant select on public.player_stats to authenticated;
+
+-- Functions: the signup trigger is never called directly; my_role() only by logged-in staff.
+revoke execute on function public.handle_new_user() from public, anon, authenticated;
+revoke execute on function public.my_role() from public, anon;
+grant execute on function public.my_role() to authenticated;
